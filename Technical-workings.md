@@ -97,7 +97,7 @@ Here is an example of a basic `manifest.json` file:
 
   }] 
 
-}```
+}
 
-
+```
 In this example, the `name` and `short_name` properties provide the name of the PWA, while the `start_url` property specifies the URL that the PWA should open to when launched. The `display` property is set to `standalone`, which means that the PWA will be launched in a standalone window without the browser's address bar. Finally, the `icons` array specifies an icon for the PWA that will be used on the user's home screen.
