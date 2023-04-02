@@ -26,7 +26,7 @@ To delete an existing article, follow these steps:
 3. Click the "Delete" button located at the bottom of the article.
 4. Confirm that you wish to delete the article.
 
-# Adding New Users to the Banana Website
+# Adding New Users
 
 To add a new user to the Banana website, follow these steps:
 
