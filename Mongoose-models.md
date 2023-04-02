@@ -16,3 +16,48 @@ Here is a breakdown of the different parts of the `articleSchema`:
 The `articleSchema` also has a `pre` hook that runs before validation to generate the `slug` and `sanitizedHtml` properties.
 
 Overall, the `article.js` file defines the structure and behavior of articles in the 'banana' project.
+
+# Overview of /routes/articles.js in the 'banana' Project
+
+The `/routes/articles.js` file is responsible for handling requests related to articles in the 'banana' project.
+
+## Endpoints
+
+The file defines the following endpoints:
+
+### GET /articles/new
+
+- This endpoint renders the `new-article` view, which allows users to create a new article.
+
+### GET /articles/:slug
+
+- This endpoint retrieves a specific article by its `slug` and renders the `article` view, which displays the article's title, author, and content.
+
+### GET /articles/:slug/edit
+
+- This endpoint retrieves a specific article by its `slug` and renders the `edit-article` view, which allows users to edit the article's title, description, and content.
+
+### POST /articles
+
+- This endpoint creates a new article in the database based on the data submitted in the request's body.
+
+### PUT /articles/:slug
+
+- This endpoint updates an existing article in the database based on the data submitted in the request's body and the `slug` parameter in the request's URL.
+
+### DELETE /articles/:slug
+
+- This endpoint deletes an existing article from the database based on the `slug` parameter in the request's URL.
+
+## Middleware
+
+The `/routes/articles.js` file also uses the following middleware:
+
+### requireAuth
+
+- This middleware checks if a user is authenticated by verifying the JWT token stored in the request's cookies. If the user is authenticated, the middleware calls the `next()` function to allow the request to continue processing. If the user is not authenticated, the middleware redirects the user to the login page.
+
+### authMiddleware
+
+- This middleware checks if a user is authenticated and has admin privileges by verifying the JWT token stored in the request's cookies and comparing the user's ID to the ID of an admin user defined in the project's `User` model. If the user is authenticated and has admin privileges, the middleware sets the `req.isAdmin` property to `true` and calls the `next()` function to allow the request to continue processing. If the user is not authenticated or does not have admin privileges, the middleware redirects the user to the login page or the admin view, depending on the request's intended destination.
+
