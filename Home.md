@@ -12,6 +12,6 @@ Project Banana is a full-stack web application for publishing articles. It allow
 
 The backend of the application is built with Node.js and Express, and uses MongoDB for data storage. User authentication is handled with JSON Web Tokens (JWT).
 
-To start the application, simply run `node server.js` in the terminal. Once the server is running, you can visit `http://localhost:3000` in your browser to view the application.
+To start the application, simply run `node server.js` in the terminal. Once the server is running, you can visit `http://localhost:1234` in your browser to view the application.
 
 Happy reading!
