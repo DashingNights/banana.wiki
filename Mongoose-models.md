@@ -1,4 +1,4 @@
-# How article.js works in the 'banana' project
+# How data saving works in the 'banana' project
 
 The `article.js` file is a module that defines the `articleSchema` for creating new articles in the 'banana' project. It uses `mongoose` for defining the schema and `marked` and `slugify` for processing the markdown content and generating a slug for each article respectively.
 
@@ -17,7 +17,7 @@ The `articleSchema` also has a `pre` hook that runs before validation to generat
 
 Overall, the `article.js` file defines the structure and behavior of articles in the 'banana' project.
 
-# Overview of /routes/articles.js in the 'banana' Project
+# Overview of how Routes are handled in the 'banana' Project
 
 The `/routes/articles.js` file is responsible for handling requests related to articles in the 'banana' project.
 
