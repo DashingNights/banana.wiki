@@ -61,3 +61,43 @@ The `/routes/articles.js` file also uses the following middleware:
 
 - This middleware checks if a user is authenticated and has admin privileges by verifying the JWT token stored in the request's cookies and comparing the user's ID to the ID of an admin user defined in the project's `User` model. If the user is authenticated and has admin privileges, the middleware sets the `req.isAdmin` property to `true` and calls the `next()` function to allow the request to continue processing. If the user is not authenticated or does not have admin privileges, the middleware redirects the user to the login page or the admin view, depending on the request's intended destination.
 
+## The Manifest File and Its Purposes
+
+The manifest file is a JSON file called `manifest.json` that provides important information about a Progressive Web App (PWA). It includes metadata about the app, such as its name, short name, icon, and start URL.
+
+The main purposes of the manifest file are:
+
+- To provide a way for users to add the PWA to their home screen.
+- To allow the browser to launch the PWA in a standalone window without the browser's address bar.
+- To provide metadata to search engines and app stores.
+- To improve the overall user experience of the PWA.
+
+The manifest file is typically included in the root directory of a PWA and is referenced in the HTML document with the `link` tag.
+
+Here is an example of a basic `manifest.json` file:
+
+```
+{ 
+
+  "name": "CollegeInsider Build 2", 
+
+  "short_name": "Insider", 
+
+  "start_url": "http://0.0.0.0:1234", <- Change the url
+
+  "display": "standalone", 
+
+  "icons": [{ 
+
+    "src": "https://subject.hkugac.edu.hk/newsletter/images/logo.jpg", <- Change the image
+
+    "sizes": "512x512", 
+
+    "type": "image/png" 
+
+  }] 
+
+}```
+
+
+In this example, the `name` and `short_name` properties provide the name of the PWA, while the `start_url` property specifies the URL that the PWA should open to when launched. The `display` property is set to `standalone`, which means that the PWA will be launched in a standalone window without the browser's address bar. Finally, the `icons` array specifies an icon for the PWA that will be used on the user's home screen.
