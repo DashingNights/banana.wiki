@@ -1,10 +1,9 @@
 # Project Banana
 
-Project Banana is a full-stack web application for publishing articles. It allows users to create an account, log in, create articles, and browse articles created by other users. The project consists of the following files:
+Project Banana is a full-stack web application for publishing articles. It allows users to create an account, log in, create articles, and browse articles created by other users. The project basically consists of the following files:
 
 - `server.js`: The main server file that sets up the Express app and connects to the MongoDB database.
 - `routes/articles.js`: Defines the API routes for creating, editing, and fetching articles.
-- `routes/auth.js`: Defines the API routes for user authentication.
 - `middleware/authMiddleware.js`: Middleware for checking if a user is authenticated and an admin.
 - `middleware/requireAuth.js`: Middleware for checking if a user is authenticated.
 - `models/article.js`: The Mongoose schema and model for an article.
