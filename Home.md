@@ -1,5 +1,5 @@
 # Project Banana
-
+##WIKI MAY BE SLIGHTLY OUTDATED DUE TO MINOR CHANGES OR OVERHAUL
 Project Banana is a full-stack web application for publishing articles. It allows users to create an account, log in, create articles, and browse articles created by other users. The project basically consists of the following files:
 
 - `server.js`: The main server file that sets up the Express app and connects to the MongoDB database.
